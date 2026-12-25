@@ -48,6 +48,10 @@ The analysis indicates a strong expansion in Netflix title releases during the l
 
 To explore the interactive report, download the PBIX file and open it in **Microsoft Power BI Desktop**.
 
+## Daily Data Analytics Tips
+
+I also publish short, practical learning notes covering data cleaning, Excel, SQL, Power BI, statistics, and analytical thinking. [Read the daily tips](DAILY_DATA_ANALYTICS_TIPS.md).
+
 ## Further improvements
 
 Potential next steps for this analysis include adding genre and country breakdowns, comparing Movies with TV Shows, and incorporating audience or engagement measures where reliable data is available.
